@@ -1,0 +1,6 @@
+# Only needed for mcp_server.py (the MCP server surface).
+# The store itself is Python stdlib only (sqlite3). Pinned below
+# 2.0: in mcp 2.x FastMCP was renamed; this codebase targets the
+# v1 FastMCP API (mcp.server.fastmcp), same as the other Second
+# Desk servers.
+mcp>=1.2,<2
